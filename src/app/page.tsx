@@ -4,6 +4,7 @@ import { Cta } from "@/components/sections/cta";
 import { Differentials } from "@/components/sections/differentials";
 import { Faq } from "@/components/sections/faq";
 import { Hero } from "@/components/sections/hero";
+import { HelpVideo } from "@/components/sections/help-video";
 import { LeadMagnet } from "@/components/sections/lead-magnet";
 import { Outcomes } from "@/components/sections/outcomes";
 import { Problems } from "@/components/sections/problems";
@@ -15,6 +16,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <HelpVideo />
       <LeadMagnet />
       <Problems />
       <Services />
