@@ -48,6 +48,7 @@ export function ProjectCard({ project, delay = 0 }: { project: Project; delay?: 
 
       <div className="p-5">
         <h3 className="text-lg font-semibold">{project.name}</h3>
+        <p className="mt-2 text-sm text-muted-foreground">{project.description}</p>
       </div>
     </Reveal>
   );

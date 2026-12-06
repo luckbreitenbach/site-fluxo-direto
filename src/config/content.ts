@@ -139,6 +139,7 @@ export const audiences = [
 
 export type Project = {
   name: string;
+  description: string;
   mediaType: "video" | "image";
   src: string | null;
 };
@@ -146,16 +147,19 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: "Vídeo 1",
+    description: "Site desenvolvido para uma barbearia.",
     mediaType: "video",
     src: "/projetos/video-1.mp4",
   },
   {
     name: "Vídeo 2",
+    description: "Site desenvolvido para uma loja de artigos militares de Barcelona.",
     mediaType: "video",
     src: "/projetos/video-2.mp4",
   },
   {
     name: "Imagem",
+    description: "Perfil de empresa otimizado no Google.",
     mediaType: "image",
     src: "/projetos/projeto.jpeg",
   },
