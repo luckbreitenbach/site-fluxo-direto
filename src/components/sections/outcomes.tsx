@@ -1,8 +1,7 @@
-import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 import { Reveal } from "@/components/ui/reveal";
 import { Section } from "@/components/ui/section";
-import { outcomes } from "@/config/content";
 
 export function Outcomes() {
   return (
@@ -20,20 +19,15 @@ export function Outcomes() {
         </h2>
       </Reveal>
 
-      <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {outcomes.map((item, index) => (
-          <Reveal
-            as="li"
-            key={item.title}
-            delay={index * 0.07}
-            className="surface-card flex h-full flex-col gap-3 p-6 transition-transform duration-300 hover:-translate-y-1"
-          >
-            <ArrowUpRight className="size-5 text-brand" aria-hidden />
-            <h3 className="text-lg font-semibold">{item.title}</h3>
-            <p className="text-sm text-muted-foreground">{item.description}</p>
-          </Reveal>
-        ))}
-      </ul>
+      <Reveal className="surface-card relative mx-auto mt-12 aspect-[16/9] w-full max-w-5xl overflow-hidden">
+        <Image
+          src="/projetos/professional-modern-dark-themed-infographic.jpg"
+          alt="Presença digital trabalhando a favor do seu negócio"
+          fill
+          sizes="(max-width: 1024px) 100vw, 1024px"
+          className="object-cover"
+        />
+      </Reveal>
     </Section>
   );
 }

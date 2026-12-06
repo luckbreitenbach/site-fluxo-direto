@@ -165,25 +165,6 @@ export const projects: Project[] = [
   },
 ];
 
-export const outcomes = [
-  {
-    title: "Mais presença",
-    description: "Sua empresa encontrada e reconhecida quando o cliente procura.",
-  },
-  {
-    title: "Mais eficiência",
-    description: "Menos tarefas manuais, mais tempo para o que gera receita.",
-  },
-  {
-    title: "Mais oportunidades",
-    description: "Canais digitais que conduzem o visitante até o contato.",
-  },
-  {
-    title: "Mais crescimento",
-    description: "Estrutura digital pronta para acompanhar a evolução do negócio.",
-  },
-];
-
 export const faqs = [
   {
     question: "Quanto custa criar um site?",
