@@ -17,17 +17,15 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Fluxo Direto | Marketing, Tecnologia e Automação para Empresas",
+    default: "Fluxo Direto | Google, WhatsApp, Sites e Automação",
     template: "%s | Fluxo Direto",
   },
   description: siteConfig.description,
   keywords: [
     "agência de marketing digital",
     "criação de sites",
-    "landing pages",
+    "criação de aplicativos",
     "automação de processos",
-    "chatbot para empresas",
-    "sistemas personalizados",
     "perfil da empresa no google",
   ],
   applicationName: siteConfig.name,
@@ -39,20 +37,20 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "Fluxo Direto | Marketing, Tecnologia e Automação para Empresas",
+    title: "Fluxo Direto | Google, WhatsApp, Sites e Automação",
     description: siteConfig.description,
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Fluxo Direto — Marketing, Tecnologia e Automação",
+        alt: "Fluxo Direto — seu negócio encontrado pelo Google e pelo WhatsApp",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fluxo Direto | Marketing, Tecnologia e Automação para Empresas",
+    title: "Fluxo Direto | Google, WhatsApp, Sites e Automação",
     description: siteConfig.description,
     images: ["/opengraph-image"],
   },

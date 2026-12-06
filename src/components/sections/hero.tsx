@@ -1,13 +1,13 @@
-import { ArrowRight, Gauge, Sparkles, TrendingUp } from "lucide-react";
+import { ArrowRight, Cog, Globe, MonitorSmartphone } from "lucide-react";
 
 import { CtaLink } from "@/components/ui/cta-link";
 import { FlowCanvas } from "@/components/sections/flow-canvas";
 import { Reveal } from "@/components/ui/reveal";
 
 const highlights = [
-  { label: "Sites que convertem", icon: TrendingUp },
-  { label: "Processos automatizados", icon: Gauge },
-  { label: "Presença digital otimizada", icon: Sparkles },
+  { label: "Sites", icon: MonitorSmartphone },
+  { label: "Perfil no Google", icon: Globe },
+  { label: "Automação e apps", icon: Cog },
 ];
 
 export function Hero() {
@@ -32,23 +32,21 @@ export function Hero() {
 
           <Reveal delay={0.05}>
             <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl lg:leading-[1.05]">
-              Seu negócio no digital.
-              <br />
-              <span className="text-gradient">Seu crescimento em movimento.</span>
+              Faça seu negócio ser encontrado e contatado pelo Google e pelo WhatsApp
             </h1>
           </Reveal>
 
           <Reveal delay={0.1}>
             <p className="max-w-2xl text-base text-pretty text-muted-foreground sm:text-lg">
-              Sites, marketing, automação e soluções digitais criadas para transformar
-              presença online em oportunidades reais de negócio.
+              Criamos sites, fortalecemos sua presença no Google e desenvolvemos
+              automações e aplicativos para aproximar sua empresa dos clientes.
             </p>
           </Reveal>
 
           <Reveal delay={0.15}>
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-              <CtaLink href="#contato" size="lg">
-                Quero fazer minha empresa crescer
+              <CtaLink href="#diagnostico" size="lg">
+                Quero um diagnóstico gratuito
                 <ArrowRight className="size-4" aria-hidden />
               </CtaLink>
               <CtaLink href="#servicos" size="lg" variant="outline">

@@ -3,7 +3,7 @@ export const siteConfig = {
   legalName: "Fluxo Direto — Agência de Marketing Digital e Soluções Digitais",
   tagline: "Marketing • Tecnologia • Automação",
   description:
-    "Sites, landing pages, automação, sistemas, aplicativos, chatbots e soluções digitais para ajudar sua empresa a crescer.",
+    "Faça seu negócio ser encontrado e contatado pelo Google e pelo WhatsApp. Sites, presença no Google, automações e aplicativos.",
   url: "https://fluxodireto.com.br",
   locale: "pt-BR",
   email: "vendascomp55@gmail.com",
@@ -30,6 +30,7 @@ export function whatsappLink(message: string = siteConfig.whatsapp.defaultMessag
 export const navLinks = [
   { label: "Início", href: "#inicio" },
   { label: "Serviços", href: "#servicos" },
+  { label: "Projetos", href: "#projetos" },
   { label: "Como funciona", href: "#como-funciona" },
   { label: "Por que Fluxo Direto", href: "#diferenciais" },
   { label: "FAQ", href: "#faq" },

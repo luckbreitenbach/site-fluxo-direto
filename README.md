@@ -36,7 +36,9 @@ Todas as informações editáveis ficam centralizadas em dois arquivos:
 - `src/config/site.ts` — nome, descrição, URL, e-mail, número de WhatsApp (com a mensagem
   automática) e itens do menu.
 - `src/config/content.ts` — serviços, problemas, diferenciais, etapas do processo,
-  segmentos atendidos, projetos, resultados e FAQ.
+  segmentos atendidos, projetos, resultados e FAQ. Os arquivos de mídia de Projetos
+  podem ser adicionados em `public/projetos`; informe o caminho em `src` nos itens
+  `projects` (vídeos em MP4 e imagem compatível com Next.js).
 
 Para trocar o número de WhatsApp, altere apenas `siteConfig.whatsapp.number` (somente
 dígitos, com DDI e DDD) e `displayNumber`.

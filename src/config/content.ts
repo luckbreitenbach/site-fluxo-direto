@@ -1,11 +1,8 @@
 import {
-  AppWindow,
-  Bot,
   Building2,
   Clock,
   Cog,
   Globe,
-  LayoutTemplate,
   type LucideIcon,
   MapPin,
   MonitorSmartphone,
@@ -32,65 +29,29 @@ export const services: Service[] = [
   {
     id: "sites",
     index: "01",
-    title: "Sites Profissionais",
+    title: "Sites",
     description:
-      "Sites modernos, rápidos e responsivos que apresentam sua empresa com credibilidade e transformam visitantes em oportunidades.",
-    cta: "Criar meu site",
+      "Sites profissionais e páginas de conversão para apresentar seu negócio e transformar visitantes em contatos.",
+    cta: "Quero um site",
     icon: MonitorSmartphone,
   },
   {
-    id: "landing-pages",
-    index: "02",
-    title: "Landing Pages",
-    description:
-      "Páginas focadas em conversão para campanhas, produtos, serviços e captação de leads.",
-    cta: "Criar minha landing page",
-    icon: LayoutTemplate,
-  },
-  {
-    id: "sistemas",
-    index: "03",
-    title: "Sistemas Personalizados",
-    description:
-      "Sistemas internos desenvolvidos para organizar, simplificar e digitalizar processos da empresa.",
-    cta: "Quero um sistema",
-    icon: AppWindow,
-  },
-  {
-    id: "aplicativos",
-    index: "04",
-    title: "Aplicativos",
-    description:
-      "Aplicativos e ferramentas digitais desenvolvidos de acordo com a necessidade do negócio.",
-    cta: "Criar uma solução",
-    icon: Smartphone,
-  },
-  {
-    id: "automacao",
-    index: "05",
-    title: "Automação",
-    description:
-      "Automatização de tarefas e processos para reduzir trabalho manual e aumentar produtividade.",
-    cta: "Automatizar meu negócio",
-    icon: Cog,
-  },
-  {
-    id: "chatbots",
-    index: "06",
-    title: "Chatbots",
-    description:
-      "Atendimento automatizado para responder clientes, captar leads e encaminhar oportunidades.",
-    cta: "Automatizar atendimento",
-    icon: Bot,
-  },
-  {
     id: "google",
-    index: "07",
+    index: "02",
     title: "Google",
     description:
       "Otimização do Perfil da Empresa no Google para melhorar presença local, visibilidade e geração de contatos.",
-    cta: "Melhorar minha presença",
+    cta: "Quero aparecer no Google",
     icon: Globe,
+  },
+  {
+    id: "automacao-apps",
+    index: "03",
+    title: "Automação e criação de apps",
+    description:
+      "Automatizações e aplicativos sob medida para simplificar processos e facilitar o atendimento.",
+    cta: "Quero automatizar meu negócio",
+    icon: Cog,
   },
 ];
 
@@ -178,33 +139,25 @@ export const audiences = [
 
 export type Project = {
   name: string;
-  segment: string;
-  service: string;
-  description: string;
+  mediaType: "video" | "image";
+  src: string | null;
 };
 
-/** Demonstrações conceituais — não representam clientes reais. */
 export const projects: Project[] = [
   {
-    name: "Clínica Vida",
-    segment: "Saúde",
-    service: "Site institucional + agendamento",
-    description:
-      "Conceito de site com apresentação de especialidades e agendamento direto pelo WhatsApp.",
+    name: "Vídeo 1",
+    mediaType: "video",
+    src: "/projetos/video-1.mp4",
   },
   {
-    name: "Studio Arq",
-    segment: "Arquitetura",
-    service: "Landing page de captação",
-    description:
-      "Conceito de página de campanha com portfólio visual e formulário de orçamento.",
+    name: "Vídeo 2",
+    mediaType: "video",
+    src: "/projetos/video-2.mp4",
   },
   {
-    name: "Rota Express",
-    segment: "Logística",
-    service: "Sistema interno + automação",
-    description:
-      "Conceito de painel para acompanhar entregas e automatizar avisos ao cliente.",
+    name: "Imagem",
+    mediaType: "image",
+    src: "/projetos/projeto.jpeg",
   },
 ];
 
@@ -245,7 +198,7 @@ export const faqs = [
   {
     question: "Vocês trabalham apenas com sites?",
     answer:
-      "Não. Trabalhamos também com automação, sistemas, aplicativos, chatbots, landing pages e presença digital.",
+      "Não. Também cuidamos da presença da sua empresa no Google e criamos automações e aplicativos sob medida.",
   },
   {
     question: "Preciso saber exatamente o que minha empresa precisa?",
@@ -260,12 +213,8 @@ export const faqs = [
 ];
 
 export const serviceOptions = [
-  "Site",
-  "Landing Page",
-  "Sistema",
-  "Aplicativo",
-  "Automação",
-  "Chatbot",
+  "Sites",
   "Google",
+  "Automação e criação de apps",
   "Outro",
 ] as const;

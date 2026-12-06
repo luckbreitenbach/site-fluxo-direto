@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Fluxo Direto — Marketing, Tecnologia e Automação";
+export const alt = "Fluxo Direto — seu negócio encontrado pelo Google e pelo WhatsApp";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -26,10 +26,10 @@ export default function OpengraphImage() {
           FLUXO DIRETO
         </div>
         <div style={{ display: "flex", fontSize: 66, lineHeight: 1.1, fontWeight: 700 }}>
-          Seu negócio no digital. Seu crescimento em movimento.
+          Faça seu negócio ser encontrado e contatado
         </div>
         <div style={{ display: "flex", fontSize: 28, color: "#b6bdcc" }}>
-          Sites • Landing pages • Sistemas • Automação • Chatbots • Google
+          Sites • Google • Automação e criação de apps
         </div>
       </div>
     ),

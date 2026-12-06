@@ -17,16 +17,16 @@ const columns = [
   {
     title: "Serviços",
     links: [
-      { label: "Sites e landing pages", href: "/#servicos" },
-      { label: "Sistemas e aplicativos", href: "/#servicos" },
-      { label: "Automação e chatbots", href: "/#servicos" },
-      { label: "Perfil no Google", href: "/#servicos" },
+      { label: "Sites", href: "/#servicos" },
+      { label: "Google", href: "/#servicos" },
+      { label: "Automação e criação de apps", href: "/#servicos" },
     ],
   },
   {
     title: "Contato",
     links: [
       { label: "Fale conosco", href: "/#contato" },
+      { label: "Diagnóstico gratuito", href: "/#diagnostico" },
       { label: "FAQ", href: "/#faq" },
       { label: "Privacidade", href: "/privacidade" },
     ],

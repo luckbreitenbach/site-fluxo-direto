@@ -56,18 +56,16 @@ export function ContactForm() {
     formState: { errors, isSubmitting },
   } = useForm<ContactValues>({
     resolver: zodResolver(contactSchema),
-    defaultValues: { service: "Site" },
+    defaultValues: { service: "Sites" },
   });
 
   useEffect(() => {
     const serviceId = searchParams.get("servico");
     if (!serviceId) return;
     const match = services.find((service) => service.id === serviceId);
-    const label = match?.title.includes("Landing")
-      ? "Landing Page"
-      : serviceOptions.find((option) =>
-          match?.title.toLowerCase().startsWith(option.toLowerCase()),
-        );
+    const label = serviceOptions.find((option) =>
+      match?.title.toLowerCase().startsWith(option.toLowerCase()),
+    );
     if (label) setValue("service", label);
   }, [searchParams, setValue]);
 
