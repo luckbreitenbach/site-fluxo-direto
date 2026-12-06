@@ -1,7 +1,7 @@
 import { ArrowRight, Cog, Globe, MonitorSmartphone } from "lucide-react";
 
 import { CtaLink } from "@/components/ui/cta-link";
-import { FlowCanvas } from "@/components/sections/flow-canvas";
+import { FluxoFundo } from "@/components/sections/fluxo-fundo";
 import { Reveal } from "@/components/ui/reveal";
 
 const highlights = [
@@ -20,9 +20,9 @@ export function Hero() {
         aria-hidden
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(60%_50%_at_50%_0%,color-mix(in_oklch,var(--brand),transparent_82%),transparent_70%)]"
       />
-      <FlowCanvas />
+      <FluxoFundo />
 
-      <div className="container-page">
+      <div className="container-page relative z-10">
         <div className="flex max-w-3xl flex-col gap-8">
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/10 px-3 py-1 text-xs font-medium tracking-wide text-brand-soft uppercase">
